@@ -69,10 +69,6 @@ struct Vanlyda {
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=VannLida45&theme=tokyonight&hide_border=true&background=0D1117&ring=C850C0&fire=C850C0&currStreakLabel=C850C0" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VannLida45&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=C850C0&line=7F00FF&point=00C6FF&area=true" width="100%" alt="Activity graph" />
-</p>
-
 <!-- Footer -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:C850C0,100:7F00FF&height=120&section=footer&animation=twinkling" width="100%" />
